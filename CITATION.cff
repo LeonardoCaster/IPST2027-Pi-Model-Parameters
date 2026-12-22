@@ -10,4 +10,5 @@ authors:
   - family-names: Kurokawa
     given-names: Sérgio
 version: 1.0.0
+license: CC-BY-4.0
 repository: "https://github.com/LeonardoCaster/IPST2027-Pi-Model-Parameters"
