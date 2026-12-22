@@ -1,5 +1,7 @@
 # IPST2027 - Pi-Model Parameters
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25546851.svg)](https://doi.org/10.5281/zenodo.25546851)
+
 ## English Version
 
 ### Description
