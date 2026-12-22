@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite this work."
+title: "IPST2027 - Pi-Model Parameters"
+type: dataset
+authors:
+  - family-names: Rister
+    given-names: Leonardo C.
+  - family-names: Dias
+    given-names: Davi S. O.
+  - family-names: Kurokawa
+    given-names: Sérgio
+version: 1.0.0
+repository: "https://github.com/LeonardoCaster/IPST2027-Pi-Model-Parameters"
